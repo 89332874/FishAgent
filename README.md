@@ -362,33 +362,6 @@ FishAgent/
 
 ---
 
-## 交流群与赞赏支持
-
-欢迎加入「闲鱼自动运营」微信群，交流部署使用、功能建议与运营经验。如果 FishAgent 对你有帮助，也欢迎自愿赞赏支持项目维护。
-
-<table>
-  <tr>
-    <th width="45%" align="center">微信群</th>
-    <td width="80" rowspan="3">&nbsp;</td>
-    <th width="45%" align="center">赞赏支持</th>
-  </tr>
-  <tr>
-    <td align="center" valign="middle">
-      <img src="docs/readme/wechat-group.png" alt="闲鱼自动运营微信群二维码" width="260" />
-    </td>
-    <td align="center" valign="middle">
-      <img src="docs/readme/sponsor.png" alt="chemmhi 的微信赞赏码" width="260" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center">扫码加入微信群，交流 FishAgent 使用经验</td>
-    <td align="center">如果觉得好用，欢迎请作者喝杯咖啡</td>
-  </tr>
-</table>
-
-> 微信群二维码标注有效期至 **2026 年 12 月 29 日**。如已过期，请通过 [Issue](https://github.com/chemmhi/FishAgent/issues) 反馈更新。
-
----
 
 ## 贡献者
 
