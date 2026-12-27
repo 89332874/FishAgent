@@ -344,34 +344,6 @@ FishAgent/
 
 ---
 
-## Star 趋势
-
-<div align="center">
-
-<a href="https://www.star-history.com/#chemmhi/FishAgent&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=chemmhi/FishAgent&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=chemmhi/FishAgent&type=Date" />
-    <img alt="FishAgent 的 GitHub Star 累计趋势" src="https://api.star-history.com/svg?repos=chemmhi/FishAgent&type=Date" width="100%" />
-  </picture>
-</a>
-
-<p><sub>图表由 Star History 根据 GitHub Star 历史自动生成，显示可能受缓存影响。</sub></p>
-
-</div>
-
----
-
-
-## 贡献者
-
-感谢每一位为 FishAgent 贡献代码、文档、问题反馈与改进建议的开发者。下方贡献者列表基于 GitHub 统计**自动更新**：
-
-<a href="https://github.com/chemmhi/FishAgent/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=chemmhi/FishAgent" alt="FishAgent 贡献者列表" />
-</a>
-
----
 
 ## 许可证与社区
 
